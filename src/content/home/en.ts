@@ -213,6 +213,7 @@ export const homeEn: HomeCopy = {
           { label: "Systems on Open Mercato", href: "/practices/open-source-erp" },
           { label: "Custom software", href: "/practices/b2b-software" },
           { label: "AI automation", href: "/practices/ai-automation" },
+          { label: "Company second brain", href: "/practices/second-brain" },
         ],
       },
       {

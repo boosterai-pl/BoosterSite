@@ -4,5 +4,6 @@ import { aiAutomation } from "./ai-automation";
 import { b2bSoftware } from "./b2b-software";
 import { crmImplementation } from "./crm-implementation";
 import { openSourceErp } from "./open-source-erp";
+import { secondBrain } from "./second-brain";
 
-export const services: readonly ServiceEntry[] = [aiAutomation, b2bSoftware, crmImplementation, openSourceErp];
+export const services: readonly ServiceEntry[] = [aiAutomation, b2bSoftware, crmImplementation, openSourceErp, secondBrain];
