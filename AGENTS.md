@@ -35,6 +35,7 @@ Read content only through `src/content/index.ts` (`loadSite`, `getJobRoles`, `ge
 | Job roles (`/careers`, `/careers/<slug>`) | `src/content/careers/<slug>.en.md` + `.pl.md` |
 | Blog posts (`/blog`, `/blog/<slug>`) | `src/content/blog/<slug>.en.md` + `.pl.md` |
 | SEO titles/descriptions, careers page labels | `src/messages/en.json` + `src/messages/pl.json` |
+| Print shop marketing landing (`/drukarnie`) | `src/content/print-marketing.ts` (`en` + `pl`, practice page shape) |
 | LegalFlow landing (Polish only) | `src/app/restrukturyzacja/page.tsx` (inline JSX) |
 
 - **Services, case studies, team** — order in the array is the display order and the `01`, `02`… numbering.
