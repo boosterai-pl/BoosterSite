@@ -3900,6 +3900,23 @@ h3,
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
 }
+/* Three photos sit in one row. */
+.pp-gallery:has(> :nth-child(3):last-child) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.pp-hero-image {
+  margin-top: 56px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line-dark);
+}
+.pp-hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+}
 .pp-shot {
   margin: 0;
   background: #fff;
