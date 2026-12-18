@@ -63,6 +63,8 @@ export type PracticeContent = {
   readonly headline: HeadlineLine;
   readonly lead: string;
   readonly heroCta?: SectionCta;
+  /** Wide photo under the hero text. */
+  readonly heroImage?: { readonly src: string; readonly alt: string };
   /** Short true facts under the hero, shown large. Only real numbers. */
   readonly facts?: readonly { readonly value: string; readonly label: string }[];
   /** Pain points, written as short scenes from the client's company. */
@@ -378,6 +380,8 @@ export type SiteContent = {
   readonly practices: readonly PracticeContent[];
   /** The /work/legalflow page. */
   readonly legalflow: PracticePage;
+  /** The /ai-training-ecommerce landing page. */
+  readonly trainingEcommerce: PracticePage;
   readonly booking: BookingContent;
 };
 
@@ -388,7 +392,7 @@ export type SiteContent = {
 /** Everything in src/content/home/en.ts and src/content/home/pl.ts. */
 export type HomeCopy = Omit<
   SiteContent,
-  "services" | "cases" | "team" | "practices" | "legalflow"
+  "services" | "cases" | "team" | "practices" | "legalflow" | "trainingEcommerce"
 >;
 
 export type ServiceCard = {

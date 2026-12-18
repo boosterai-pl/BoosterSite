@@ -51,6 +51,11 @@ export function PracticeLayout({ page }: Props) {
               </a>
             </div>
           ) : null}
+          {page.heroImage ? (
+            <div className="pp-hero-image" data-reveal>
+              <Image src={page.heroImage.src} alt={page.heroImage.alt} width={1376} height={768} sizes="(max-width: 1440px) 100vw, 1440px" priority />
+            </div>
+          ) : null}
           {page.facts ? (
             <dl className="pp-facts" data-reveal-stagger>
               {page.facts.map((fact) => (
